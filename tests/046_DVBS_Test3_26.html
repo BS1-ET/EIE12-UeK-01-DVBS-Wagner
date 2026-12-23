@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 3: Anlage planen – DVB-S · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Signalweg-Mappe</a><span>Satellitenempfang DVB-S · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 3</span></div>
+<h1>Test LS 3: Anlage planen</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Satellitenempfang DVB-S · Test 3 · zu LS 3</span><span>046_DVBS_Test3_26</span></footer>
+</main>
+<script>window.TEST={"id": "046_DVBS_Test3_26", "ls": 3, "kurz": "Test 3", "weg": false, "fragen": [{"t": "sc", "k": "IA2", "q": "Welcher Multischalter passt für zwei Satelliten und sechs Dosen?", "o": ["9/8", "5/8", "5/4", "9/4"], "a": 0, "e": "Zwei Satelliten brauchen 8 Sat-ZF-Eingänge plus 1 terrestrischen, also 9. Für sechs Dosen reichen 8 Ausgänge."}, {"t": "num", "k": "IA3", "q": "Ein Kabel ist 24 m lang und dämpft mit 28 dB je 100 m. Wie groß ist die Dämpfung?", "u": "dB · 2 Nachkommastellen", "a": 6.72, "tol": 0.011, "e": "a = 24 · 28 dB : 100 = 6,72 dB"}, {"t": "num", "k": "IA3", "q": "LNB 76 dBµV, Kabel 1: 2,50 dB, Multischalter 4 dB, Kabel 2: 6,25 dB, Dose 1 dB. Welcher Pegel liegt an der Dose?", "u": "dBµV · 2 Nachkommastellen", "a": 62.25, "tol": 0.011, "e": "76 − 2,50 − 4 − 6,25 − 1 = 62,25 dBµV"}, {"t": "sc", "k": "IA3", "q": "An einer Dose misst du 44 dBµV bei DVB-S2. Wie bewertest du das?", "o": ["zu niedrig, mindestens 47 dBµV sind nötig", "in Ordnung", "zu hoch, höchstens 40 dBµV sind erlaubt", "Der Pegel ist bei Sat egal."], "a": 0, "e": "Zulässig sind 47 bis 77 dBµV."}, {"t": "sc", "k": "IA2", "q": "Was gleicht ein Multischalter mit Entzerrung (Preemphase) aus?", "o": ["die Schräglage des Kabels", "die Netzspannung", "den Azimut der Antenne", "die Lautstärke der Sender"], "a": 0, "e": "Das Kabel dämpft hohe Frequenzen stärker. Der Multischalter dämpft dafür die tiefen stärker."}, {"t": "sc", "k": "IC3", "q": "Eine Sat-Antenne sitzt an der Wand, Oberkante 1,2 m unter der Dachkante, der LNB ragt 0,9 m vor die Wand. Liegt sie im geschützten Bereich?", "o": ["Nein, der Abstand zur Dachkante ist kleiner als 2 m.", "Ja, beide Werte passen.", "Ja, an der Wand ist immer geschützt.", "Nein, der Wandabstand ist zu groß."], "a": 0, "e": "Beide Bedingungen müssen erfüllt sein: mindestens 2 m unter der Dachkante und höchstens 1,5 m von der Wand."}, {"t": "sc", "k": "IA1", "q": "Welchen Kupferquerschnitt braucht der Potentialausgleich der Kabelschirme mindestens?", "o": ["4 mm²", "0,75 mm²", "1,5 mm²", "2,5 mm²"], "a": 0, "e": "Potentialausgleich mindestens 4 mm² Kupfer. Die Erdung einer Antenne über Dach braucht mindestens 16 mm²."}, {"t": "num", "k": "IB2", "q": "Eine Anlage mit Multischalter 9/8 versorgt fünf Dosen. Wie viele Abschlusswiderstände brauchst du für die freien Ausgänge?", "u": "Stück · ganze Zahl", "a": 3, "tol": 0, "e": "8 Ausgänge − 5 Dosen = 3 freie Ausgänge"}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>

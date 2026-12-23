@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eingangscheck: Was weißt du noch? – DVB-S · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Signalweg-Mappe</a><span>Satellitenempfang DVB-S · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Eingangscheck</span></div>
+<h1>Eingangscheck: Was weißt du noch?</h1>
+<p class="intro">Ohne Note, nur für dich. Das Ergebnis zeigt dir, welchen Lernweg du heute wählen solltest.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Satellitenempfang DVB-S · Eingangscheck · vor LS 1</span><span>012_DVBS_Eingangscheck_26</span></footer>
+</main>
+<script>window.TEST={"id": "012_DVBS_Eingangscheck_26", "ls": 0, "kurz": "Eingangscheck", "weg": true, "fragen": [{"t": "sc", "k": "IA1", "q": "In welcher Einheit gibt man den Pegel an einer Antennensteckdose an?", "o": ["dBµV", "dB", "Watt", "Ohm"], "a": 0, "e": "dBµV ist ein absoluter Pegel, bezogen auf 1 µV. dB allein ist nur ein Verhältnis, z. B. eine Dämpfung."}, {"t": "num", "k": "IA3", "q": "Ein Kabel dämpft mit 20 dB je 100 m. Wie groß ist die Dämpfung bei 15 m?", "u": "dB · 2 Nachkommastellen", "a": 3.0, "tol": 0.011, "e": "a = 15 · 20 dB : 100 = 3,00 dB"}, {"t": "num", "k": "IA3", "q": "Am Verstärkerausgang liegen 80 dBµV. Kabel und Dose dämpfen zusammen 13 dB. Welcher Pegel liegt an der Dose?", "u": "dBµV · ganze Zahl", "a": 67, "tol": 0, "e": "80 dBµV − 13 dB = 67 dBµV"}, {"t": "sc", "k": "IA2", "q": "Wie ändert sich die Dämpfung eines Koaxialkabels, wenn die Frequenz steigt?", "o": ["Sie wird größer.", "Sie wird kleiner.", "Sie bleibt gleich.", "Sie wird negativ."], "a": 0, "e": "Je höher die Frequenz, desto größer die Kabeldämpfung. Deshalb rechnet man bei der niedrigsten und höchsten Frequenz."}, {"t": "sc", "k": "IA1", "q": "Welchen Wellenwiderstand haben Koaxialkabel in Antennenanlagen?", "o": ["75 Ω", "50 Ω", "100 Ω", "230 Ω"], "a": 0, "e": "Antennen- und Kabelfernsehanlagen arbeiten mit 75 Ω."}, {"t": "sc", "k": "IA2", "q": "Welche Netzstruktur hat von jeder Dose ein eigenes Kabel zum Verteilpunkt?", "o": ["Sternstruktur", "Baumstruktur", "Reihenstruktur", "Ringstruktur"], "a": 0, "e": "Bei der Sternstruktur hängt jede Dose an einem eigenen Kabel. Ein Fehler betrifft dann nur eine Dose."}, {"t": "sc", "k": "IA2", "q": "Wozu dient ein Abschlusswiderstand?", "o": ["Er verhindert Reflexionen am offenen Leitungsende.", "Er verstärkt das Signal.", "Er schützt vor Blitzschlag.", "Er versorgt den LNB mit Strom."], "a": 0, "e": "Ein offenes Leitungsende reflektiert das Signal. Der Abschlusswiderstand mit 75 Ω verhindert das."}, {"t": "sc", "k": "IA1", "q": "Wie heißt die Schiene im Keller, an der alle Potentialausgleichsleiter zusammenlaufen?", "o": ["Haupterdungsschiene (HES)", "Hutschiene", "Sammelschiene des Zählers", "Neutralleiterschiene"], "a": 0, "e": "An der Haupterdungsschiene (HES) werden Schutz- und Potentialausgleichsleiter mit dem Erder verbunden."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>

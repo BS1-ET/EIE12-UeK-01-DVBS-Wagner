@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 5: Alles zusammen – DVB-S · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Signalweg-Mappe</a><span>Satellitenempfang DVB-S · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 5</span></div>
+<h1>Test LS 5: Alles zusammen</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Satellitenempfang DVB-S · Test 5 · zu LS 1–5</span><span>066_DVBS_Test5_26</span></footer>
+</main>
+<script>window.TEST={"id": "066_DVBS_Test5_26", "ls": 5, "kurz": "Test 5", "weg": false, "fragen": [{"t": "num", "k": "IA3", "q": "Ein Transponder sendet auf 11 671 MHz (H). Wie groß ist die Sat-ZF?", "u": "MHz · ganze Zahl", "a": 1921, "tol": 0, "e": "Unter 11 700 MHz, also Low-Band: 11 671 − 9 750 = 1 921 MHz"}, {"t": "num", "k": "IA3", "q": "LNB 74 dBµV, Kabel 12 m und 30 m mit je 30 dB/100 m, Multischalter 3 dB, Dose 1 dB. Welcher Pegel liegt an der Dose?", "u": "dBµV · 2 Nachkommastellen", "a": 57.4, "tol": 0.011, "e": "74 − 3,60 − 3 − 9,00 − 1 = 57,40 dBµV"}, {"t": "sc", "k": "IC2", "q": "Eine Kundin fragt: „Was bedeutet MER 17 dB?“ Welche Antwort passt?", "o": ["„Ihr Signal ist sauber, und es gibt Reserve für schlechtes Wetter.“", "„Das ist das Modulation Error Ratio nach dem Demodulator.“", "„Das müssen Sie nicht verstehen.“", "„Das heißt, das Kabel ist 17 m lang.“"], "a": 0, "e": "Einfache Worte, die den Nutzen zeigen, helfen der Kundin am meisten."}, {"t": "sc", "k": "IA2", "q": "Warum hat jede Dose ein eigenes Kabel zum Multischalter?", "o": ["Damit jeder Receiver unabhängig Satellit, Band und Polarisation wählen kann.", "Weil Koaxialkabel höchstens 10 m lang sein darf.", "Damit der Strom gleichmäßig verteilt wird.", "Weil jede Dose geerdet werden muss."], "a": 0, "e": "Der Multischalter schaltet für jeden Ausgang einzeln um."}, {"t": "mc", "k": "IB2", "q": "Was gehört in ein Übergabeprotokoll? (mehrere richtig)", "o": ["Pegel und MER an jeder Dose", "Potentialausgleich mit Querschnitt", "Bestätigung der Einweisung", "Lieblingssender des Monteurs", "WLAN-Passwort der Kundin"], "a": [0, 1, 2], "e": "Messwerte, Schutzmaßnahmen und Einweisung werden dokumentiert."}, {"t": "sc", "k": "IC3", "q": "Die Antenne kommt auf einen Mast über dem Dach, das Haus hat keinen äußeren Blitzschutz. Was ist zusätzlich nötig?", "o": ["Erdung mit mindestens 16 mm² Kupfer", "nichts, der Mast schützt sich selbst", "ein zweiter LNB", "ein längeres Netzkabel"], "a": 0, "e": "Über Dach liegt die Antenne nicht im geschützten Bereich. Antenne bzw. Mast werden geerdet, der Potentialausgleich bleibt nötig."}, {"t": "sc", "k": "IIB2", "q": "Du gibst als Beobachter Feedback. Was ist am hilfreichsten?", "o": ["„Du hast nachgefragt, das war gut. Erkläre die Messwerte noch einfacher.“", "„War schon okay.“", "„Das war schlecht.“", "„Ich hätte das besser gemacht.“"], "a": 0, "e": "Gutes Feedback nennt ein Beispiel, eine Stärke und einen Tipp."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>

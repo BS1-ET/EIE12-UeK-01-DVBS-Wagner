@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 2: Vom Satelliten ins Kabel – DVB-S · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Signalweg-Mappe</a><span>Satellitenempfang DVB-S · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 2</span></div>
+<h1>Test LS 2: Vom Satelliten ins Kabel</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Satellitenempfang DVB-S · Test 2 · zu LS 2</span><span>036_DVBS_Test2_26</span></footer>
+</main>
+<script>window.TEST={"id": "036_DVBS_Test2_26", "ls": 2, "kurz": "Test 2", "weg": false, "fragen": [{"t": "sc", "k": "IA2", "q": "Was macht der LNB?", "o": ["Er verstärkt das Signal rauscharm und setzt es auf die Sat-ZF um.", "Er verteilt das Signal auf acht Dosen.", "Er wandelt das Signal in ein Bild um.", "Er dreht die Antenne zum Satelliten."], "a": 0, "e": "LNB = Low Noise Block Converter: rauscharm verstärken und auf 950 bis 2 150 MHz umsetzen."}, {"t": "num", "k": "IA3", "q": "Ein Transponder sendet auf 10 832 MHz (H). Wie groß ist die Sat-ZF?", "u": "MHz · ganze Zahl", "a": 1082, "tol": 0, "e": "Unter 11 700 MHz, also Low-Band: 10 832 − 9 750 = 1 082 MHz"}, {"t": "num", "k": "IA3", "q": "Ein Transponder sendet auf 12 051 MHz (V). Wie groß ist die Sat-ZF?", "u": "MHz · ganze Zahl", "a": 1451, "tol": 0, "e": "Über 11 700 MHz, also High-Band: 12 051 − 10 600 = 1 451 MHz"}, {"t": "num", "k": "IA3", "q": "Das Messgerät zeigt 1 952 MHz, 14 V und 22 kHz an. Auf welcher Frequenz sendet der Satellit?", "u": "MHz · ganze Zahl", "a": 12552, "tol": 0, "e": "22 kHz an bedeutet High-Band: 1 952 + 10 600 = 12 552 MHz"}, {"t": "sc", "k": "IA1", "q": "Welche Schaltsignale gehören zu einem horizontalen Transponder im High-Band?", "o": ["18 V und 22 kHz an", "14 V und 22 kHz an", "18 V und 22 kHz aus", "14 V und 22 kHz aus"], "a": 0, "e": "Horizontal = 18 V, vertikal = 14 V. High-Band = 22 kHz an."}, {"t": "sc", "k": "IB2", "q": "Welcher LNB wird zusammen mit einem üblichen Multischalter eingesetzt?", "o": ["Quattro-LNB", "Quad-LNB", "Single-LNB", "Octo-LNB"], "a": 0, "e": "Der Quattro-LNB liefert die vier festen Ebenen. Quad und Octo schalten selbst um und versorgen Receiver direkt."}, {"t": "num", "k": "IB2", "q": "Eine Anlage empfängt einen Satelliten mit einem Quattro-LNB. Wie viele Kabel führen vom LNB zum Multischalter?", "u": "Kabel · ganze Zahl", "a": 4, "tol": 0, "e": "Vier Ebenen: V-Low, V-High, H-Low, H-High. Jede braucht ein Kabel."}, {"t": "sc", "k": "IA2", "q": "Womit wählt der Receiver bei zwei Satelliten die Position A oder B?", "o": ["mit einem DiSEqC-Befehl", "mit 230 V", "mit einer höheren Lautstärke", "mit dem Abschlusswiderstand"], "a": 0, "e": "14/18 V und 22 kHz reichen nur für vier Ebenen. Den Satelliten wählt ein DiSEqC-Befehl."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>
